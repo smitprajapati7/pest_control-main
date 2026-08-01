@@ -392,7 +392,7 @@ export default function AboutPage() {
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                <a href="tel:+919876543210">
+                <a href="tel:+9313045227">
                   <Phone className="mr-2 w-5 h-5" />
                   Call Us
                 </a>

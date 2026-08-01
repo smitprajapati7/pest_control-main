@@ -10,14 +10,14 @@ export function FloatingButtons() {
     const message = encodeURIComponent(
       "Hello! I'm interested in your pest control services. Please provide more information."
     );
-    window.open(`https://wa.me/919876543210?text=${message}`, "_blank");
+    window.open(`https://wa.me/9313045227?text=${message}`, "_blank");
   };
 
   return (
     <>
       <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
         <a
-          href="tel:+919876543210"
+          href="tel:+9313045227"
           className="flex items-center justify-center w-14 h-14 rounded-full bg-brand-green-600 text-white shadow-lg hover:bg-brand-green-700 hover:scale-110 transition-all duration-300 animate-pulse"
           aria-label="Call Now"
         >

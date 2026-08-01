@@ -27,7 +27,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Call Us",
-    content: "+91 XXXXXXXXXX",
+    content: "+91 93130 45227",
     action: "tel:+91XXXXXXXXXX",
   },
   {
@@ -150,7 +150,7 @@ export default function ContactPage() {
                         <Input
                           id="phone"
                           type="tel"
-                          placeholder="+91 XXXXXXXXXX"
+                          placeholder="+91 93130 45227"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         />
@@ -254,16 +254,16 @@ export default function ContactPage() {
                   </p>
                   <div className="space-y-3">
                     <Button asChild className="w-full bg-brand-green-600 hover:bg-brand-green-700">
-                      <a href="tel:+919876543210">
+                      <a href="tel:+9313045227">
                         <Phone className="mr-2 w-4 h-4" />
-                        +91 XXXXXXXXXX                      </a>
+                        +91 93130 45227                      </a>
                     </Button>
-                    <Button asChild variant="outline" className="w-full border-white text-white hover:bg-white/10">
-                      <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                    <Button asChild variant="outline" className="w-full border-green-600 text-green-600 hover:bg-green-600/10">
+                      <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                         <MessageCircle className="mr-2 w-4 h-4" />
                         WhatsApp Chat
-                      </a>
-                    </Button>
+                       </a>
+</Button>
                   </div>
                 </CardContent>
               </Card>
@@ -278,7 +278,7 @@ export default function ContactPage() {
                     Facing a severe pest emergency? Call our hotline anytime.
                   </p>
                   <Button asChild className="bg-red-600 hover:bg-red-700">
-                    <a href="tel:+919876543210">Emergency Hotline</a>
+                    <a href="tel:+9313045227">Emergency Hotline</a>
                   </Button>
                 </CardContent>
               </Card>

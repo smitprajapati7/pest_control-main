@@ -54,7 +54,7 @@ const defaultServices = [
     name: "Rodent Control",
     slug: "rodent-control",
     description: "Humane trapping and prevention solutions",
-    image_url: "https://images.pexels.com/photos/38271/ipad-tablet-technology-computer.jpg",
+    image_url: "https://images.pexels.com/photos/8252682/pexels-photo-8252682.jpeg",
     price_range: "₹1,500 - ₹8,000",
   },
   {
@@ -70,7 +70,7 @@ const defaultServices = [
     name: "Mosquito Control",
     slug: "mosquito-control",
     description: "Indoor and outdoor fogging solutions",
-    image_url: "https://images.pexels.com/photos/1755944/pexels-photo-1755944.jpeg",
+    image_url: "https://images.pexels.com/photos/8252682/pexels-photo-8252682.jpeg",
     price_range: "₹799 - ₹2,500",
   },
   {
@@ -78,7 +78,7 @@ const defaultServices = [
     name: "General Pest Control",
     slug: "general-pest-control",
     description: "Complete protection for all household pests",
-    image_url: "https://images.pexels.com/photos/4099359/pexels-photo-4099359.jpeg",
+    image_url: "https://images.pexels.com/photos/8252682/pexels-photo-8252682.jpeg",
     price_range: "₹1,500 - ₹5,000",
   },
 ];
@@ -239,9 +239,9 @@ export default function HomePage() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-secondary"
+                className="border-green-600 text-green-600 hover:bg-green-600 hover:text-white"
               >
-                <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="mr-2 w-5 h-5" />
                   WhatsApp Now
                 </a>
@@ -250,9 +250,9 @@ export default function HomePage() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-secondary"
+                className="border-green-600 text-green-600 hover:bg-green-600 hover:text-white"
               >
-                <a href="tel:+919876543210">
+                <a href="tel:+9313045227">
                   <Phone className="mr-2 w-5 h-5" />
                   Call Now
                 </a>
@@ -420,7 +420,7 @@ export default function HomePage() {
 
             <div className="relative group rounded-2xl overflow-hidden h-80">
               <Image
-                src="https://images.pexels.com/photos/1486208/pexels-photo-1486208.jpeg"
+                src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg"
                 alt="Commercial pest control"
                 fill
                 className="object-cover group-hover:scale-110 transition-transform duration-700"
@@ -616,11 +616,11 @@ export default function HomePage() {
               asChild
               size="lg"
               variant="outline"
-              className="border-white text-white hover:bg-white/10"
+              className="border-green-600 text-green-600 hover:bg-green-600/10"
             >
-              <a href="tel:+919876543210">
+              <a href="tel:+9313045227">
                 <Phone className="mr-2 w-5 h-5" />
-                +91 XXXXXXXXXX              </a>
+                +91 93130 45227              </a>
             </Button>
           </div>
         </div>
@@ -655,7 +655,7 @@ export default function HomePage() {
               {
                 title: "Monsoon Pest Prevention Guide",
                 excerpt: "Essential tips to keep your home pest-free during the rainy season.",
-                image: "https://images.pexels.com/photos/1755944/pexels-photo-1755944.jpeg",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSZB6hLwVlZPf2hVyDMTQMVfcqFyMobe_Uq16P0yQlCA&s=10",
                 slug: "monsoon-pest-prevention",
               },
             ].map((post) => (

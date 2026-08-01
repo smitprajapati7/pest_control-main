@@ -194,7 +194,7 @@ export default function BookingPage() {
                         <Input
                           id="mobile"
                           type="tel"
-                          placeholder="+91 XXXXXXXXXX"
+                          placeholder="+91 93130 45227"
                           value={formData.mobile_number}
                           onChange={(e) => setFormData({ ...formData, mobile_number: e.target.value })}
                           required
@@ -368,20 +368,20 @@ export default function BookingPage() {
                   <p className="text-gray-300 text-sm mb-4">
                     Call us directly for emergency pest control services
                   </p>
-                  <Button asChild className="w-full bg-brand-green-600 hover:bg-brand-green-700">
-                    <a href="tel:+919876543210">
+                  <Button asChild className="w-full mt-3 border-blue-600 text-blue-600 hover:bg-blue-600/10">
+                    <a href="tel:+91 93130 45227">
                       <Phone className="mr-2 w-4 h-4" />
-                      +91 XXXXXXXXXX                    </a>
+                      +91 93130 45227                    
+                    </a>
                   </Button>
-                  <Button asChild variant="outline" className="w-full mt-3 border-white text-white hover:bg-white/10">
-                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                  <Button asChild variant="outline" className="w-full mt-3 border-blue-600 text-blue-600 hover:bg-blue-600/10">
+                    <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="mr-2 w-4 h-4" />
                       WhatsApp Chat
                     </a>
                   </Button>
                 </CardContent>
               </Card>
-
               <Card className="border-none shadow-lg bg-brand-green-50">
                 <CardContent className="p-6">
                   <h3 className="text-lg font-bold text-secondary mb-4">

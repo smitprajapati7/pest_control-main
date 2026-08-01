@@ -58,7 +58,7 @@ export function Header() {
                   key={item.name}
                   href={item.href}
                   className={`text-sm font-medium transition-colors hover:text-primary ${
-                    isScrolled ? "text-secondary" : "text-white"
+                    isScrolled ? "text-secondary" : "text-blue"
                   }`}
                 >
                   {item.name}
@@ -68,11 +68,11 @@ export function Header() {
 
             <div className="hidden md:flex items-center gap-3">
               <a
-                href="tel:+919876543210"
+                href="tel:+9313045227"
                 className="flex items-center gap-2 text-sm font-medium text-secondary"
               >
                 <Phone className="w-4 h-4" />
-                <span>+91 XXXXXXXXXX</span>
+                <span>+91 93130 45227</span>
               </a>
               <Button asChild className="btn-primary bg-brand-green-600 hover:bg-brand-green-700">
                 <Link href="/booking">Book Now</Link>
@@ -128,11 +128,11 @@ export function Header() {
                   </Link>
                 </Button>
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+9313045227"
                   className="flex items-center justify-center gap-2 mt-3 text-sm font-medium text-secondary"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>+91 XXXXXXXXXX</span>
+                  <span>+91 93130 45227</span>
                 </a>
               </div>
             </div>

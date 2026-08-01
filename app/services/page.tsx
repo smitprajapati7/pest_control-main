@@ -163,9 +163,9 @@ export default function ServicesPage() {
               <Button
                 asChild
                 variant="outline"
-                className="border-white text-white hover:bg-white/10"
+                className="border-green-600 text-green-600 hover:bg-green-600 hover:text-white"
               >
-                <a href="tel:+919876543210">
+                <a href="tel:+9313045227">
                   <Phone className="mr-2 w-4 h-4" />
                   Call Now
                 </a>
@@ -246,9 +246,9 @@ export default function ServicesPage() {
             <div className="flex flex-wrap gap-4">
               <Button
                 asChild
-                className="bg-white text-brand-green-600 hover:bg-gray-100"
+                className="border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white"
               >
-                <a href="tel:+919876543210">
+                <a href="tel:+9313045227">
                   <Phone className="mr-2 w-4 h-4" />
                   Call Us
                 </a>
@@ -256,9 +256,10 @@ export default function ServicesPage() {
               <Button
                 asChild
                 variant="outline"
-                className="border-white text-white hover:bg-white/10"
+                className="border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white"
+
               >
-                <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="mr-2 w-4 h-4" />
                   WhatsApp
                 </a>

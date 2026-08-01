@@ -12,7 +12,7 @@ const defaultTestimonials: Testimonial[] = [
   {
     id: "1",
     customer_name: "Rajesh Kumar",
-    customer_photo_url: "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
+    customer_photo_url: "https://www.magnific.com/free-photos-vectors/beautiful",
     rating: 5,
     review_text: "Excellent service! The team arrived on time and completely eliminated the termite problem. Very professional and the warranty gives peace of mind. Highly recommended for anyone facing termite issues.",
     location: "Gurgaon",

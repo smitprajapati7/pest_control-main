@@ -155,13 +155,13 @@ export default function FAQPage() {
               </Link>
             </Button>
             <Button asChild variant="outline">
-              <a href="tel:+919876543210">
+              <a href="tel:+9313045227">
                 <Phone className="mr-2 w-4 h-4" />
                 Call Us
               </a>
             </Button>
             <Button asChild variant="outline">
-              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="mr-2 w-4 h-4" />
                 WhatsApp
               </a>

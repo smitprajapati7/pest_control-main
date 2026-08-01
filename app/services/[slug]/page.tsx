@@ -271,7 +271,7 @@ export default function ServiceDetailPage() {
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                <a href="tel:+919876543210">
+                <a href="tel:+9313045227">
                   <Phone className="mr-2 w-5 h-5" />
                   Call Now
                 </a>
@@ -403,10 +403,10 @@ export default function ServiceDetailPage() {
                   </Button>
                   <div className="mt-4 text-center">
                     <a
-                      href="tel:+919876543210"
+                      href="tel:+9313045227"
                       className="text-brand-green-600 font-medium text-sm hover:underline"
                     >
-                      Or call: +91 XXXXXXXXXX                    </a>
+                      Or call: +91 93130 45227                    </a>
                   </div>
                 </CardContent>
               </Card>
@@ -420,13 +420,13 @@ export default function ServiceDetailPage() {
                   </p>
                   <div className="space-y-3">
                     <Button asChild className="w-full bg-[#25D366] hover:bg-[#20BD5A]">
-                      <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+                      <a href="https://wa.me/9313045227" target="_blank" rel="noopener noreferrer">
                         <MessageCircle className="mr-2 w-4 h-4" />
                         WhatsApp Chat
                       </a>
                     </Button>
                     <Button asChild variant="outline" className="w-full border-white text-white hover:bg-white/10">
-                      <a href="tel:+919876543210">
+                      <a href="tel:+9313045227">
                         <Phone className="mr-2 w-4 h-4" />
                         Call Now
                       </a>
